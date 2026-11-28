@@ -7057,5 +7057,18 @@
     "currency": "USD",
     "imageUrl": "https://sanmartinwatches.com/wp-content/uploads/2026/11/SAN-MARTIN-SN0144DG1-01.webp",
     "url": "https://sanmartinwatches.com/shop/new-arrivals/sn0144-dg1/"
+  },
+  {
+    "id": "wolfgang-heinrich-radiance-klassik",
+    "brand": "Wolfgang Heinrich",
+    "brandSlug": "wolfgang-heinrich",
+    "title": "Radiance Klassik",
+    "description": "New release from Wolfgang Heinrich.",
+    "dropDate": "2026-11-28",
+    "status": "live",
+    "price": 9166.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0639/9046/4763/files/OCT10309_2f6302d2-0a77-4be1-af65-c7129e2253d5.jpg?v=1795735926",
+    "url": "https://heinrich.watch/products/radiance-klassik"
   }
 ]
