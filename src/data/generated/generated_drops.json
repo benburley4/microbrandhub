@@ -7070,5 +7070,70 @@
     "currency": "HKD",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0639/9046/4763/files/OCT10309_2f6302d2-0a77-4be1-af65-c7129e2253d5.jpg?v=1795735926",
     "url": "https://heinrich.watch/products/radiance-klassik"
+  },
+  {
+    "id": "santurce-nivada-grenchen-chronoking-racing-grey-m",
+    "brand": "Santurce",
+    "brandSlug": "santurce",
+    "title": "Nivada Grenchen Chronoking Racing Grey Mecaquartz",
+    "description": "New release from Santurce.",
+    "dropDate": "2026-11-29",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/IMG_2632.webp?v=1795909221",
+    "url": "https://santurcecollection.store/products/nivada-grenchen-chronoking-racing-grey-mecaquartz"
+  },
+  {
+    "id": "santurce-nivada-grenchen-chronoking-green-mecaqua",
+    "brand": "Santurce",
+    "brandSlug": "santurce",
+    "title": "Nivada Grenchen Chronoking Green Mecaquartz",
+    "description": "New release from Santurce.",
+    "dropDate": "2026-11-29",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/IMG_2608.webp?v=1795905521",
+    "url": "https://santurcecollection.store/products/nivada-grenchen-chronoking-green-mecaquartz"
+  },
+  {
+    "id": "santurce-nivada-grenchen-f77-mk2-smoky-quartz-1",
+    "brand": "Santurce",
+    "brandSlug": "santurce",
+    "title": "Nivada Grenchen F77 Mk2 Smoky Quartz - 100 Years - 38mm",
+    "description": "Limited edition from Santurce.",
+    "dropDate": "2026-11-29",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/f77-100-years-smoky-quartz-front-view_1080x_c1f141ae-4b71-4eac-a40e-024d7b32a10e.webp?v=1795817980",
+    "url": "https://santurcecollection.store/products/nida-grenchen-f77-mk2-smoky-quartz-100-years-38mm"
+  },
+  {
+    "id": "santurce-tutima-m2-seven-seas-s-6156-11",
+    "brand": "Santurce",
+    "brandSlug": "santurce",
+    "title": "Tutima M2 Seven Seas S 6156-11",
+    "description": "New release from Santurce.",
+    "dropDate": "2026-11-29",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/Tutima_6156-11_2_1920x1920_2e69a6af-7623-4563-bc2f-0e01846036c8.jpg?v=1795803336",
+    "url": "https://santurcecollection.store/products/tutima-m2-seven-seas-s-6156-11"
+  },
+  {
+    "id": "santurce-nivada-grenchen-super-antarctic-black-and",
+    "brand": "Santurce",
+    "brandSlug": "santurce",
+    "title": "Nivada Grenchen Super Antarctic Black & Orange - 38mm  No Date",
+    "description": "New release from Santurce.",
+    "dropDate": "2026-11-29",
+    "status": "live",
+    "price": 9498.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/super-antarctic-black-orange-flat-link-bracelet_1080x_19ed1ea7-ea6f-4181-8141-1215d68ea160.webp?v=1795800836",
+    "url": "https://santurcecollection.store/products/nivada-grenchen-super-antarctic-black-orange-38mm-no-date"
   }
 ]
