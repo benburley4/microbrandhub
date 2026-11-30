@@ -3113,7 +3113,7 @@
     "title": "MAD Preventor HD12™, 36 mm, Lederband",
     "description": "Sold out",
     "dropDate": "2026-09-01",
-    "status": "live",
+    "status": "sold_out",
     "price": 81993.0,
     "currency": "GBP",
     "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=Hanhart",
@@ -3126,7 +3126,7 @@
     "title": "MAD Preventor HD12™, 36mm, Edelstahl-Armband",
     "description": "Sold out",
     "dropDate": "2026-09-01",
-    "status": "live",
+    "status": "sold_out",
     "price": 96377.0,
     "currency": "GBP",
     "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=Hanhart",
@@ -7135,5 +7135,18 @@
     "currency": "HKD",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/super-antarctic-black-orange-flat-link-bracelet_1080x_19ed1ea7-ea6f-4181-8141-1215d68ea160.webp?v=1795800836",
     "url": "https://santurcecollection.store/products/nivada-grenchen-super-antarctic-black-orange-38mm-no-date"
+  },
+  {
+    "id": "formex-automatic-cosc-castle-rock-39-mm-for-s",
+    "brand": "Formex",
+    "brandSlug": "formex",
+    "title": "Automatic COSC \"Castle Rock\" 39 mm for Scottish Watches",
+    "description": "Limited edition of 100 pieces from Formex.",
+    "dropDate": "2026-11-30",
+    "status": "live",
+    "price": 2060.0,
+    "currency": "CHF",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-uok04hg6nb/products/1183/images/5634/0339.9.6231.101__91792.1795711182.386.513.jpg?c=1",
+    "url": "https://formexwatch.com/watches/essence-thirtynine-automatic-chronometer-castle-rock-scottish-watches/"
   }
 ]
