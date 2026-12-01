@@ -7148,5 +7148,57 @@
     "currency": "CHF",
     "imageUrl": "https://cdn11.bigcommerce.com/s-uok04hg6nb/products/1183/images/5634/0339.9.6231.101__91792.1795711182.386.513.jpg?c=1",
     "url": "https://formexwatch.com/watches/essence-thirtynine-automatic-chronometer-castle-rock-scottish-watches/"
+  },
+  {
+    "id": "baltic-stepgraph-pebble-labradorite-baltic-wa",
+    "brand": "Baltic",
+    "brandSlug": "baltic",
+    "title": "Stepgraph Pebble Labradorite - Baltic Watches",
+    "description": "New release from Baltic.",
+    "dropDate": "2026-12-01",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.baltic-watches.com/f/73554/3543x2657/296e39100e/stepgraph-labradorite-face.jpg?width=1200",
+    "url": "https://baltic-watches.com/en/products/stepgraph-pebble-labradorite"
+  },
+  {
+    "id": "baltic-stepgraph-pebble-red-tiger-eye-baltic",
+    "brand": "Baltic",
+    "brandSlug": "baltic",
+    "title": "Stepgraph Pebble Red Tiger Eye - Baltic Watches",
+    "description": "New release from Baltic.",
+    "dropDate": "2026-12-01",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.baltic-watches.com/f/73554/3543x2657/1a7255ffca/stepgraph-red-tiger-eye-face.jpg?width=1200",
+    "url": "https://baltic-watches.com/en/products/stepgraph-pebble-red-tiger-eye"
+  },
+  {
+    "id": "baltic-stepgraph-pebble-lapis-lazuli-baltic-w",
+    "brand": "Baltic",
+    "brandSlug": "baltic",
+    "title": "Stepgraph Pebble Lapis Lazuli - Baltic Watches",
+    "description": "New release from Baltic.",
+    "dropDate": "2026-12-01",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.baltic-watches.com/f/73554/3543x2657/bd872059b0/stepgraph-lapis-lazuli-face.jpg?width=1200",
+    "url": "https://baltic-watches.com/en/products/stepgraph-pebble-lapis-lazuli"
+  },
+  {
+    "id": "baltic-stepgraph-pebble-bloodstone-baltic-wat",
+    "brand": "Baltic",
+    "brandSlug": "baltic",
+    "title": "Stepgraph Pebble Bloodstone - Baltic Watches",
+    "description": "New release from Baltic.",
+    "dropDate": "2026-12-01",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.baltic-watches.com/f/73554/3543x2657/f06781d681/stepgraph-bloodstone-face.jpg?width=1200",
+    "url": "https://baltic-watches.com/en/products/stepgraph-pebble-bloodstone"
   }
 ]
