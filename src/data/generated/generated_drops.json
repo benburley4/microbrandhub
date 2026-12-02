@@ -3139,7 +3139,7 @@
     "title": "Limited Edition - GMT",
     "description": "40mmAutomatic",
     "dropDate": "2026-09-03",
-    "status": "live",
+    "status": "sold_out",
     "price": 795.0,
     "currency": "USD",
     "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=Unimatic",
@@ -3152,7 +3152,7 @@
     "title": "Limited Edition - Time Only",
     "description": "40mmAutomatic",
     "dropDate": "2026-09-03",
-    "status": "live",
+    "status": "sold_out",
     "price": 670.0,
     "currency": "USD",
     "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=Unimatic",
@@ -3165,7 +3165,7 @@
     "title": "Limited Edition - ProDiver",
     "description": "New drop from Unimatic.",
     "dropDate": "2026-09-03",
-    "status": "live",
+    "status": "sold_out",
     "price": 650.0,
     "currency": "USD",
     "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=Unimatic",
@@ -7200,5 +7200,18 @@
     "currency": "USD",
     "imageUrl": "https://cdn.baltic-watches.com/f/73554/3543x2657/f06781d681/stepgraph-bloodstone-face.jpg?width=1200",
     "url": "https://baltic-watches.com/en/products/stepgraph-pebble-bloodstone"
+  },
+  {
+    "id": "formex-automatic-horizon-blue-40-mm",
+    "brand": "Formex",
+    "brandSlug": "formex",
+    "title": "Automatic Horizon Blue 40 mm",
+    "description": "New release from Formex.",
+    "dropDate": "2026-12-02",
+    "status": "live",
+    "price": 830.0,
+    "currency": "CHF",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-uok04hg6nb/products/1171/images/5597/0661.1.6536.840__25213.1789624276.386.513.jpg?c=1",
+    "url": "https://formexwatch.com/watches/air-field-horizon-blue-40-mm/"
   }
 ]
