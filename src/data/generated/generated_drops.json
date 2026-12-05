@@ -7915,5 +7915,70 @@
     "currency": "GBP",
     "imageUrl": "https://cdn.shopify.com/s/files/1/1001/3019/3755/files/Tiki_Coconut_Brown.png?v=1791899644",
     "url": "https://geistwatches.com/products/tiki-coconut-brown"
+  },
+  {
+    "id": "bamford-viracocha-bonsai-gmt-black",
+    "brand": "Bamford",
+    "brandSlug": "bamford",
+    "title": "Viracocha Bonsai GMT - Black",
+    "description": "New release from Bamford.",
+    "dropDate": "2026-12-05",
+    "status": "live",
+    "price": 1800.0,
+    "currency": "GBP",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0140/7218/4890/files/Viracocha_GMT_Black_Front.jpg?v=1796300976",
+    "url": "https://bamfordlondon.com/products/viracocha-bonsai-gmt-black"
+  },
+  {
+    "id": "bamford-viracocha-bonsai-gmt-silver",
+    "brand": "Bamford",
+    "brandSlug": "bamford",
+    "title": "Viracocha Bonsai GMT - Silver",
+    "description": "New release from Bamford.",
+    "dropDate": "2026-12-05",
+    "status": "live",
+    "price": 1800.0,
+    "currency": "GBP",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0140/7218/4890/files/Viracocha_GMT_Silver_Front.jpg?v=1796300538",
+    "url": "https://bamfordlondon.com/products/viracocha-bonsai-gmt-silver"
+  },
+  {
+    "id": "brew-metric-court-edition",
+    "brand": "Brew",
+    "brandSlug": "brew",
+    "title": "Metric - Court Edition",
+    "description": "New release from Brew.",
+    "dropDate": "2026-12-05",
+    "status": "sold_out",
+    "price": 3778.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Tennis-Front-HD-A.jpg?v=1788367279",
+    "url": "https://www.brew-watches.com/products/metric-court-edition"
+  },
+  {
+    "id": "brew-metric-manual-wind-copper-watch",
+    "brand": "Brew",
+    "brandSlug": "brew",
+    "title": "Metric - Manual Wind Copper Watch",
+    "description": "New release from Brew.",
+    "dropDate": "2026-12-05",
+    "status": "live",
+    "price": 6959.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0565/5029/3573/files/Copper-Manua-Wind-Soilder-SD.jpg?v=1767639530",
+    "url": "https://www.brew-watches.com/products/metric-manual-wind-copper"
+  },
+  {
+    "id": "monterey-kitty-hawk-ek-v-2",
+    "brand": "Monterey",
+    "brandSlug": "monterey",
+    "title": "Kitty Hawk EK (V.2)",
+    "description": "New release from Monterey.",
+    "dropDate": "2026-12-05",
+    "status": "live",
+    "price": 349.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0644/5540/9922/files/KITTYHAWK_7.png?v=1796323121",
+    "url": "https://montereywatches.com/products/kitty-hawk-ek-v2-2027"
   }
 ]
