@@ -8071,5 +8071,57 @@
     "currency": "USD",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0068/1675/9872/files/xeric-retroscope-vintage-mint-00-1x1.jpg?v=1754071819",
     "url": "https://www.xeric.com/products/retroscope-jump-hour-vintage-mint-rts-1169-11r"
+  },
+  {
+    "id": "aethelsohn-evermont",
+    "brand": "Aethelsohn",
+    "brandSlug": "aethelsohn",
+    "title": "Evermont",
+    "description": "New release from Aethelsohn.",
+    "dropDate": "2026-12-09",
+    "status": "live",
+    "price": 109.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0774/3858/3043/files/5_f34193e1-2ea1-45b1-82f2-58545a55180c.png?v=1791958290",
+    "url": "https://aethelsohnwatch.com/products/evermont"
+  },
+  {
+    "id": "anoma-a1-essence",
+    "brand": "Anoma",
+    "brandSlug": "anoma",
+    "title": "A1 Essence",
+    "description": "New release from Anoma.",
+    "dropDate": "2026-12-09",
+    "status": "live",
+    "price": 2200.0,
+    "currency": "GBP",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0786/9874/2085/files/34.jpg?v=1779897629",
+    "url": "https://anomawatches.com/products/a1-essence"
+  },
+  {
+    "id": "san-martin-san-martin-watches-new-sn0149-gb3-40mm-o",
+    "brand": "San Martin",
+    "brandSlug": "san-martin",
+    "title": "San Martin Watches New SN0149-GB3 40mm Original Design Dive Watch Automatic Mechanical Miyota 90S5 Waterproof 100m BGW-X1 Luminous - San Martin Offici",
+    "description": "New release from San Martin.",
+    "dropDate": "2026-12-09",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://sanmartinwatches.com/wp-content/uploads/2026/12/SAN-MARTIN-SN0149-GB3-01.webp",
+    "url": "https://sanmartinwatches.com/shop/new-arrivals/sn0149-gb3/"
+  },
+  {
+    "id": "unimatic-modello-tre-u3fb-ant",
+    "brand": "Unimatic",
+    "brandSlug": "unimatic",
+    "title": "Modello Tre U3FB-ANT",
+    "description": "Limited edition from Unimatic.",
+    "dropDate": "2026-12-09",
+    "status": "live",
+    "price": 995.0,
+    "currency": "EUR",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/1044/1582/2154/files/U3FB-ANT-Hero.png?v=1795787697",
+    "url": "https://unimaticwatches.com/products/uwk-u3fb-ant"
   }
 ]
