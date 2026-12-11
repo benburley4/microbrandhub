@@ -8331,5 +8331,31 @@
     "currency": "USD",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0003/4688/2057/files/ADX_M_Brush_SS_Y_d2465b64-4f76-48f4-bc4e-1a6fbf08ad5e.png?v=1796626470",
     "url": "https://wisetimepiece.com/products/adamascus-adx-m-true-gmt-meteorite"
+  },
+  {
+    "id": "formex-automatic-chronometer-space-rock-41-mm",
+    "brand": "Formex",
+    "brandSlug": "formex",
+    "title": "Automatic Chronometer \"Space Rock\" 41 mm",
+    "description": "Limited edition of 100 pieces from Formex.",
+    "dropDate": "2026-12-11",
+    "status": "live",
+    "price": 2060.0,
+    "currency": "CHF",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-uok04hg6nb/products/1184/images/5642/0334.1.6191.100__74805.1796791855.386.513.jpg?c=1",
+    "url": "https://formexwatch.com/watches/essence-41-automatic-chronometer-space-rock/"
+  },
+  {
+    "id": "formex-automatic-chronometer-leggera-space-roc",
+    "brand": "Formex",
+    "brandSlug": "formex",
+    "title": "Automatic Chronometer Leggera \"Space Rock\" 41 mm",
+    "description": "Limited edition of 100 pieces from Formex.",
+    "dropDate": "2026-12-11",
+    "status": "live",
+    "price": 1990.0,
+    "currency": "CHF",
+    "imageUrl": "https://cdn11.bigcommerce.com/s-uok04hg6nb/products/1185/images/5643/0331.4.6191.911__05705.1796792140.386.513.jpg?c=1",
+    "url": "https://formexwatch.com/watches/essence-leggera-41-automatic-chronometer-space-rock/"
   }
 ]
