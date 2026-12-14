@@ -8734,5 +8734,57 @@
     "currency": "EUR",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0079/4869/7659/files/AWAKES_nMai-GuillocheMain_Borealis_Packshot.jpg?v=1779204904",
     "url": "https://awakewatches.com/products/guilloche-main-borealis"
+  },
+  {
+    "id": "earthen-summit-mk-ii-sunbreak",
+    "brand": "Earthen",
+    "brandSlug": "earthen",
+    "title": "Summit MK II Sunbreak",
+    "description": "New release from Earthen.",
+    "dropDate": "2026-12-14",
+    "status": "live",
+    "price": 8573.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0607/5721/3246/files/Sunbreak-front.png?v=1797233791",
+    "url": "https://earthen-co.com/products/summit-mk-ii-sunbreak"
+  },
+  {
+    "id": "earthen-summit-mk-ii-whiteout-noir",
+    "brand": "Earthen",
+    "brandSlug": "earthen",
+    "title": "Summit MK II Whiteout Noir",
+    "description": "New release from Earthen.",
+    "dropDate": "2026-12-14",
+    "status": "live",
+    "price": 8573.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0607/5721/3246/files/WhiteoutNoir-front.png?v=1797234189",
+    "url": "https://earthen-co.com/products/summit-mk-ii-whiteout-noir"
+  },
+  {
+    "id": "studio-underd0g-jennifer-blue-gen2",
+    "brand": "Studio Underd0g",
+    "brandSlug": "studio-underd0g",
+    "title": "Jennifer Blue (Gen2)",
+    "description": "New release from Studio Underd0g.",
+    "dropDate": "2026-12-14",
+    "status": "live",
+    "price": 9225.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0564/6784/9378/files/02ADBE_Product_Card.png?v=1797248117",
+    "url": "https://underd0g.com/products/02adbe"
+  },
+  {
+    "id": "unimatic-modello-tre-u3-mmc",
+    "brand": "Unimatic",
+    "brandSlug": "unimatic",
+    "title": "Modello Tre U3-MMC",
+    "description": "Limited edition from Unimatic.",
+    "dropDate": "2026-12-14",
+    "status": "sold_out",
+    "price": 0.0,
+    "currency": "EUR",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/1044/1582/2154/files/U3-MMC-Hero.png?v=1795799135",
+    "url": "https://unimaticwatches.com/products/uwk-u3-mmc"
   }
 ]
