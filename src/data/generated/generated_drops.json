@@ -9046,5 +9046,57 @@
     "currency": "USD",
     "imageUrl": "https://cdn.shopify.com/s/files/1/1165/0300/files/D4-BW-OK-QR-BR-39.png?v=1797290177",
     "url": "https://www.vaerwatches.com/products/d4-outerknown-solar-diver-beachwood-39mm-usa"
+  },
+  {
+    "id": "thorn-thorn-t031-39mm-automatic-gmt-watch",
+    "brand": "Thorn",
+    "brandSlug": "thorn",
+    "title": "THORN T031 39mm Automatic GMT Watch",
+    "description": "New release from Thorn.",
+    "dropDate": "2026-12-18",
+    "status": "live",
+    "price": 219.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0754/3347/6404/files/T031_2.jpg?v=1797599895",
+    "url": "https://www.thornwatches.com/products/thorn-t031-automatic-gmt-watch"
+  },
+  {
+    "id": "thorn-hruodland-f038-38mm-enamel-dial-automati",
+    "brand": "Thorn",
+    "brandSlug": "thorn",
+    "title": "HRUODLAND F038 38mm Enamel Dial Automatic Watch",
+    "description": "New release from Thorn.",
+    "dropDate": "2026-12-18",
+    "status": "live",
+    "price": 159.0,
+    "currency": "USD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0754/3347/6404/files/Hruodland_F038_24.jpg?v=1797580220",
+    "url": "https://www.thornwatches.com/products/hruodland-f038-38mm-enamel-dial-automatic-watch"
+  },
+  {
+    "id": "venezianico-arsenale-ti-damascus-6221561c",
+    "brand": "Venezianico",
+    "brandSlug": "venezianico",
+    "title": "Arsenale Ti-Damascus - 6221561C",
+    "description": "New release from Venezianico.",
+    "dropDate": "2026-12-18",
+    "status": "live",
+    "price": 1200.0,
+    "currency": "EUR",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2509/2418/files/ArsenaleTi-Damascus-6221561C-1.png?v=1797510002",
+    "url": "https://www.venezianico.com/products/arsenale-ti-damascus-6221561c"
+  },
+  {
+    "id": "william-wood-test-product",
+    "brand": "William Wood",
+    "brandSlug": "william-wood",
+    "title": "Test Product",
+    "description": "New release from William Wood.",
+    "dropDate": "2026-12-18",
+    "status": "sold_out",
+    "price": 0.0,
+    "currency": "GBP",
+    "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=William+Wood",
+    "url": "https://williamwoodwatches.com/products/test-product"
   }
 ]
