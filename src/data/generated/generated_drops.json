@@ -9098,5 +9098,18 @@
     "currency": "GBP",
     "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=William+Wood",
     "url": "https://williamwoodwatches.com/products/test-product"
+  },
+  {
+    "id": "franklord-franklord-eccentrica-asymmetric-small",
+    "brand": "Franklord",
+    "brandSlug": "franklord",
+    "title": "Franklord Eccentrica | Asymmetric Small Seconds Watch – The Midnight Tide",
+    "description": "New release from Franklord.",
+    "dropDate": "2026-12-19",
+    "status": "live",
+    "price": 4999.0,
+    "currency": "INR",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0774/8032/9521/files/WhatsApp_Image_2026-10-30_at_5.55.32_PM_1.jpg?v=1797679225",
+    "url": "https://buyfranklord.com/products/franklord-eccentrica-asymmetric-small-seconds-watch-the-midnight-tide"
   }
 ]
