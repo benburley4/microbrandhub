@@ -3243,7 +3243,7 @@
     "title": "Navygraf Meteorite CMM.10 Limited Edition",
     "description": "New drop from Yema.",
     "dropDate": "2026-09-25",
-    "status": "live",
+    "status": "sold_out",
     "price": 3350.0,
     "currency": "USD",
     "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=Yema",
@@ -9254,5 +9254,57 @@
     "currency": "HKD",
     "imageUrl": "https://cdn.shopify.com/s/files/1/0088/9058/1055/files/SnootyBitcoin08.jpg?v=1797140615",
     "url": "https://isotopewatches.com/products/snooty-x-isotope-dead-money"
+  },
+  {
+    "id": "jack-mason-canton-anthracite",
+    "brand": "Jack Mason",
+    "brandSlug": "jack-mason",
+    "title": "Canton Anthracite",
+    "description": "New release from Jack Mason.",
+    "dropDate": "2026-12-24",
+    "status": "live",
+    "price": 11130.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0027/2357/7914/files/JM-H203-001-1_e4148c60-b274-4d05-bcb6-a8e2eda88136.png?v=1770134149",
+    "url": "https://jackmasonbrand.com/products/canton-anthracite"
+  },
+  {
+    "id": "jack-mason-canton-agave",
+    "brand": "Jack Mason",
+    "brandSlug": "jack-mason",
+    "title": "Canton Agave",
+    "description": "New release from Jack Mason.",
+    "dropDate": "2026-12-24",
+    "status": "live",
+    "price": 11130.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0027/2357/7914/files/JM-H203-004-1_f3525a28-60c7-435a-89c6-b647247c9e93.png?v=1770134452",
+    "url": "https://jackmasonbrand.com/products/canton-agave"
+  },
+  {
+    "id": "squale-corallo-ultra-fin-squale-watches",
+    "brand": "Squale",
+    "brandSlug": "squale",
+    "title": "Corallo Ultra-Fin - Squale Watches",
+    "description": "Limited edition of 100 pieces from Squale.",
+    "dropDate": "2026-12-24",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://squalewatch.ru/wp-content/uploads/2026/12/corallo-ultra-fin-1-1.png",
+    "url": "https://squalewatch.ru/product/corallo-ultra-fin/"
+  },
+  {
+    "id": "squale-exclusive-squale-watches",
+    "brand": "Squale",
+    "brandSlug": "squale",
+    "title": "Exclusive - Squale Watches",
+    "description": "Limited edition from Squale.",
+    "dropDate": "2026-12-24",
+    "status": "live",
+    "price": 0.0,
+    "currency": "USD",
+    "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=Squale",
+    "url": "https://squalewatch.ru/product-category/chasy/squale-exclusive/"
   }
 ]
