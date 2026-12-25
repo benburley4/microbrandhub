@@ -9306,5 +9306,44 @@
     "currency": "USD",
     "imageUrl": "https://placehold.co/600x400/1c1917/d97706?text=Squale",
     "url": "https://squalewatch.ru/product-category/chasy/squale-exclusive/"
+  },
+  {
+    "id": "santurce-nivada-grenchen-f77-mk2-azurite-100-yea",
+    "brand": "Santurce",
+    "brandSlug": "santurce",
+    "title": "Nivada Grenchen F77 MK2 Azurite– 100 Years Edition – 38m",
+    "description": "Limited edition from Santurce.",
+    "dropDate": "2026-12-25",
+    "status": "sold_out",
+    "price": 14958.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/f77-100-years-azurite-front-view_1800x1800_9ea8348b-fbb9-45b6-87e7-cb3c01d8e266.webp?v=1798145231",
+    "url": "https://santurcecollection.store/products/nivada-grenchen-f77-mk2-azurite-100-years-edition-38m"
+  },
+  {
+    "id": "santurce-laco-aachen-arktis-39-limited-edition-au",
+    "brand": "Santurce",
+    "brandSlug": "santurce",
+    "title": "Laco Aachen Arktis 39 Limited Edition Automatic",
+    "description": "Limited edition of 250 pieces from Santurce.",
+    "dropDate": "2026-12-25",
+    "status": "sold_out",
+    "price": 4535.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/laco-fliegeruhr-aachen-produkt-39mm-front_1600x1600_76e0f708-1546-4cc4-8750-a468b93dafc3.webp?v=1798133201",
+    "url": "https://santurcecollection.store/products/laco-aachen-arktis-39-limited-edition"
+  },
+  {
+    "id": "santurce-laco-augsburg-arktis-39-limited-edition",
+    "brand": "Santurce",
+    "brandSlug": "santurce",
+    "title": "Laco Augsburg Arktis 39 Limited Edition Automatic",
+    "description": "Limited edition of 250 pieces from Santurce.",
+    "dropDate": "2026-12-25",
+    "status": "live",
+    "price": 4535.0,
+    "currency": "HKD",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0750/1375/1024/files/laco-fliegeruhr-augsburg-produkt-39mm-front_1600x1600_6b780efe-2fc3-4167-8cbb-48ecbcbca755.webp?v=1798131818",
+    "url": "https://santurcecollection.store/products/laco-augsburg-arktis-39-limited-edition"
   }
 ]
